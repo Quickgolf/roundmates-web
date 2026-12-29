@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Einladung · Roundmates</title><meta name="robots" content="noindex">
+<link rel="preload" href="schriften/instrument-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="schriften/schrift.css"><link rel="stylesheet" href="seite.css"><link rel="icon" href="bilder/icon.png"><link rel="apple-touch-icon" href="bilder/icon.png"><meta name="theme-color" content="#0f3d2e"></head><body>
+<div class="tafel"><header class="kopf breit"><a href="index.html"><img src="bilder/icon.png" width="38" height="38" alt="">Roundmates</a><a href="hilfe.html">Hilfe</a></header></div><main class="text"><h1>Du bist eingeladen</h1><p>Jemand möchte dich in seine Gruppe bei Roundmates holen.</p><p><a id="auf" class="knopf" href="index.html">Zur Startseite</a></p>
+<div id="mit" hidden><h2>Es passiert nichts?</h2><p>Dann fehlt die App noch auf deinem iPhone. Hast du sie schon, öffne „Community“ und „Gruppen“ und gib diesen Code ein: <span id="code" class="code"></span></p></div>
+<script>{const c=location.hash.slice(1).toUpperCase();if(/^[A-Z0-9]{6,12}$/.test(c)){const a=document.getElementById('auf');a.href='roundmates://gruppe/'+c;a.textContent='In Roundmates öffnen';document.getElementById('code').textContent=c;document.getElementById('mit').hidden=false}}</script></main>
+<footer class="fuss breit"><a href="index.html">Startseite</a><a href="hilfe.html">Hilfe</a><a href="regeln.html">Spielregeln</a><a href="datenschutz.html">Datenschutz</a><a href="impressum.html">Impressum</a><span>Kartendaten © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende</a></span></footer>
+</body></html>
